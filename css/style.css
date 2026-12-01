@@ -917,7 +917,7 @@ section.section-alt {
 
 .skills-categories-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1.25rem;
 }
 
@@ -927,6 +927,12 @@ section.section-alt {
   border-radius: var(--radius-md);
   padding: 1.4rem;
   box-shadow: var(--shadow);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.skill-cat-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
 }
 
 .skill-cat-header {
@@ -948,6 +954,30 @@ section.section-alt {
   align-items: center;
   justify-content: center;
   font-size: 1rem;
+}
+
+.skill-cat-icon.soft {
+  background: rgba(16, 185, 129, 0.14);
+  color: var(--emerald);
+}
+
+.skill-cat-icon.interest {
+  background: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+}
+
+[data-theme="light"] .skill-cat-icon.interest {
+  color: var(--accent);
+}
+
+.tech-pill.soft-pill {
+  border-color: rgba(16, 185, 129, 0.28);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.tech-pill.interest-pill {
+  border-color: rgba(99, 102, 241, 0.28);
+  background: rgba(99, 102, 241, 0.08);
 }
 
 .skill-cat-title {
